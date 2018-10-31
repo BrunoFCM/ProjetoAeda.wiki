@@ -1,1 +1,0 @@
-Progresso: Não testada/Incompleta
